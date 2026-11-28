@@ -16,22 +16,22 @@ If you want to have a site build by me [Click Here](https://jessehoekema.com/#co
 
 # 🕧 Coding Stats:
 
-> ⏱️ **Total this week:** 6 hrs 55 mins
+> ⏱️ **Total this week:** 7 hrs 15 mins
 
 ```text
 💾 Languages:
-unknown         5h 25m 42s   ██████████████░░░░░░░░░░░  54.08%
-Rust            1h 6m 2s     ███░░░░░░░░░░░░░░░░░░░░░░  10.97%
-Svelte          59m 52s      ███░░░░░░░░░░░░░░░░░░░░░░  9.94%
-Python          30m 38s      ██░░░░░░░░░░░░░░░░░░░░░░░  5.09%
-TypeScript      28m 56s      ██░░░░░░░░░░░░░░░░░░░░░░░  4.80%
+unknown         5h 32m 25s   ██████████████░░░░░░░░░░░  53.01%
+Rust            1h 6m 2s     ███░░░░░░░░░░░░░░░░░░░░░░  10.53%
+Svelte          59m 52s      ███░░░░░░░░░░░░░░░░░░░░░░  9.55%
+TypeScript      30m 56s      ██░░░░░░░░░░░░░░░░░░░░░░░  4.93%
+Markdown        30m 50s      ██░░░░░░░░░░░░░░░░░░░░░░░  4.92%
 
 💼 Projects:
-RadioMaster     2h 3m 21s    ███████░░░░░░░░░░░░░░░░░░  27.37%
-sketch_oct18a   1h 34m 16s   ██████░░░░░░░░░░░░░░░░░░░  20.92%
-jesse           1h 1m 3s     ████░░░░░░░░░░░░░░░░░░░░░  13.55%
-case            43m 48s      ███░░░░░░░░░░░░░░░░░░░░░░  9.72%
-MidiMaster      40m 54s      ███░░░░░░░░░░░░░░░░░░░░░░  9.08%
+RadioMaster     2h 3m 21s    ███████░░░░░░░░░░░░░░░░░░  26.18%
+sketch_oct18a   1h 34m 16s   █████░░░░░░░░░░░░░░░░░░░░  20.00%
+jesse           1h 14m 15s   ████░░░░░░░░░░░░░░░░░░░░░  15.76%
+case            43m 48s      ███░░░░░░░░░░░░░░░░░░░░░░  9.29%
+MidiMaster      40m 54s      ███░░░░░░░░░░░░░░░░░░░░░░  8.68%
 ```
 
 # 📊 GitHub Stats:
