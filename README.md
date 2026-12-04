@@ -16,22 +16,22 @@ If you want to have a site build by me [Click Here](https://jessehoekema.com/#co
 
 # 🕧 Coding Stats:
 
-> ⏱️ **Total this week:** 1 hrs 35 mins
+> ⏱️ **Total this week:** 1 hrs 48 mins
 
 ```text
 💾 Languages:
-unknown                     1h 5m 42s   ██████████████░░░░░░░░░░░  55.23%
-Shell                       31m 34s     ███████░░░░░░░░░░░░░░░░░░  26.54%
-TypeScript                  15m 54s     ████░░░░░░░░░░░░░░░░░░░░░  13.37%
-Python                      3m 47s      █░░░░░░░░░░░░░░░░░░░░░░░░  3.18%
-Svelte                      2m 0s       █░░░░░░░░░░░░░░░░░░░░░░░░  1.68%
+unknown                     1h 15m 22s   ███████████████░░░░░░░░░░  56.07%
+Shell                       31m 34s      ██████░░░░░░░░░░░░░░░░░░░  23.48%
+TypeScript                  15m 54s      ███░░░░░░░░░░░░░░░░░░░░░░  11.83%
+HTML                        4m 59s       █░░░░░░░░░░░░░░░░░░░░░░░░  3.71%
+Python                      3m 47s       █░░░░░░░░░░░░░░░░░░░░░░░░  2.81%
 
 💼 Projects:
-jesse                       40m 48s     ███████████░░░░░░░░░░░░░░  42.71%
-jessehoekema.is-a.dev       31m 21s     █████████░░░░░░░░░░░░░░░░  32.82%
-scratch-2026-11-03-6e9872   8m 34s      ███░░░░░░░░░░░░░░░░░░░░░░  8.97%
-listenbrainz-csv-upload     7m 4s       ██░░░░░░░░░░░░░░░░░░░░░░░  7.40%
-my-react-app                3m 50s      ██░░░░░░░░░░░░░░░░░░░░░░░  4.01%
+jesse                       40m 48s      ██████████░░░░░░░░░░░░░░░  38.59%
+jessehoekema.is-a.dev       34m 34s      █████████░░░░░░░░░░░░░░░░  32.70%
+scratch-2026-11-03-6e9872   8m 34s       ███░░░░░░░░░░░░░░░░░░░░░░  8.10%
+listenbrainz-csv-upload     7m 4s        ██░░░░░░░░░░░░░░░░░░░░░░░  6.68%
+ferrum                      6m 35s       ██░░░░░░░░░░░░░░░░░░░░░░░  6.23%
 ```
 
 # 📊 GitHub Stats:
