@@ -16,22 +16,22 @@ If you want to have a site build by me [Click Here](https://jessehoekema.com/#co
 
 # 🕧 Coding Stats:
 
-> ⏱️ **Total this week:** 4 hrs 49 mins
+> ⏱️ **Total this week:** 5 hrs 24 mins
 
 ```text
 💾 Languages:
-unknown                 4h 7m 50s    ██████████████░░░░░░░░░░░  54.89%
-TypeScript              1h 33m 34s   ██████░░░░░░░░░░░░░░░░░░░  20.72%
-JavaScript              22m 16s      ██░░░░░░░░░░░░░░░░░░░░░░░  4.93%
-Shell                   20m 1s       ██░░░░░░░░░░░░░░░░░░░░░░░  4.43%
-JSON                    14m 52s      █░░░░░░░░░░░░░░░░░░░░░░░░  3.29%
+unknown                 4h 38m 26s   ██████████████░░░░░░░░░░░  53.24%
+TypeScript              1h 46m 52s   ██████░░░░░░░░░░░░░░░░░░░  20.43%
+Swift                   33m 54s      ██░░░░░░░░░░░░░░░░░░░░░░░  6.48%
+JavaScript              24m 16s      ██░░░░░░░░░░░░░░░░░░░░░░░  4.64%
+Shell                   20m 1s       █░░░░░░░░░░░░░░░░░░░░░░░░  3.83%
 
 💼 Projects:
-PWWMOBIEL               2h 49m 21s   ██████████████░░░░░░░░░░░  55.06%
-PWWStatus               48m 26s      ████░░░░░░░░░░░░░░░░░░░░░  15.75%
-jessehoekema.is-a.dev   34m 34s      ███░░░░░░░░░░░░░░░░░░░░░░  11.24%
-jesse                   17m 44s      ██░░░░░░░░░░░░░░░░░░░░░░░  5.77%
-Xcode                   14m 53s      ██░░░░░░░░░░░░░░░░░░░░░░░  4.84%
+PWWMOBIEL               3h 24m 10s   ███████████████░░░░░░░░░░  58.88%
+PWWStatus               52m 48s      ████░░░░░░░░░░░░░░░░░░░░░  15.23%
+jessehoekema.is-a.dev   34m 34s      ███░░░░░░░░░░░░░░░░░░░░░░  9.97%
+jesse                   17m 44s      ██░░░░░░░░░░░░░░░░░░░░░░░  5.11%
+Xcode                   14m 53s      ██░░░░░░░░░░░░░░░░░░░░░░░  4.29%
 ```
 
 # 📊 GitHub Stats:
