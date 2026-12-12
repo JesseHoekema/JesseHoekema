@@ -16,22 +16,21 @@ If you want to have a site build by me [Click Here](https://jessehoekema.com/#co
 
 # 🕧 Coding Stats:
 
-> ⏱️ **Total this week:** 4 hrs 31 mins
+> ⏱️ **Total this week:** 4 hrs 34 mins
 
 ```text
 💾 Languages:
-unknown      3h 58m 36s   ██████████████░░░░░░░░░░░  53.94%
-TypeScript   1h 30m 58s   ██████░░░░░░░░░░░░░░░░░░░  20.57%
-Swift        33m 54s      ██░░░░░░░░░░░░░░░░░░░░░░░  7.66%
-JavaScript   24m 16s      ██░░░░░░░░░░░░░░░░░░░░░░░  5.49%
-JSON         14m 52s      █░░░░░░░░░░░░░░░░░░░░░░░░  3.36%
+unknown      4h 3m 37s    ██████████████░░░░░░░░░░░  55.42%
+TypeScript   1h 30m 58s   ██████░░░░░░░░░░░░░░░░░░░  20.69%
+Swift        33m 54s      ██░░░░░░░░░░░░░░░░░░░░░░░  7.71%
+JavaScript   22m 16s      ██░░░░░░░░░░░░░░░░░░░░░░░  5.07%
+JSON         16m 52s      █░░░░░░░░░░░░░░░░░░░░░░░░  3.84%
 
 💼 Projects:
-PWWMOBIEL    3h 24m 10s   ██████████████████░░░░░░░  70.60%
-PWWStatus    52m 48s      █████░░░░░░░░░░░░░░░░░░░░  18.26%
-Xcode        14m 53s      ██░░░░░░░░░░░░░░░░░░░░░░░  5.15%
-jesse        9m 10s       █░░░░░░░░░░░░░░░░░░░░░░░░  3.17%
-ferrum       6m 35s       █░░░░░░░░░░░░░░░░░░░░░░░░  2.28%
+PWWMOBIEL    3h 24m 10s   ██████████████████░░░░░░░  68.75%
+PWWStatus    52m 48s      █████░░░░░░░░░░░░░░░░░░░░  17.78%
+jesse        23m 2s       ██░░░░░░░░░░░░░░░░░░░░░░░  7.76%
+Xcode        16m 59s      ██░░░░░░░░░░░░░░░░░░░░░░░  5.72%
 ```
 
 # 📊 GitHub Stats:
