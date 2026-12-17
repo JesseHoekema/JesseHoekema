@@ -16,22 +16,22 @@ If you want to have a site build by me [Click Here](https://jessehoekema.com/#co
 
 # 🕧 Coding Stats:
 
-> ⏱️ **Total this week:** 4 hrs 51 mins
+> ⏱️ **Total this week:** 5 hrs 3 mins
 
 ```text
 💾 Languages:
-unknown      4h 26m 32s   ███████████████░░░░░░░░░░  58.97%
-JavaScript   46m 56s      ███░░░░░░░░░░░░░░░░░░░░░░  10.38%
-HTML         38m 16s      ███░░░░░░░░░░░░░░░░░░░░░░  8.47%
-TypeScript   34m 42s      ██░░░░░░░░░░░░░░░░░░░░░░░  7.68%
-Shell        19m 47s      ██░░░░░░░░░░░░░░░░░░░░░░░  4.38%
+unknown      4h 37m 42s   ███████████████░░░░░░░░░░  59.70%
+JavaScript   46m 56s      ███░░░░░░░░░░░░░░░░░░░░░░  10.09%
+HTML         38m 16s      ███░░░░░░░░░░░░░░░░░░░░░░  8.23%
+TypeScript   34m 42s      ██░░░░░░░░░░░░░░░░░░░░░░░  7.46%
+Shell        21m 47s      ██░░░░░░░░░░░░░░░░░░░░░░░  4.68%
 
 💼 Projects:
-PWWPLANNER   2h 39m 11s   ██████████░░░░░░░░░░░░░░░  38.49%
-PWWMOBIEL    1h 37m 57s   ██████░░░░░░░░░░░░░░░░░░░  23.68%
-PWWStatus    43m 42s      ███░░░░░░░░░░░░░░░░░░░░░░  10.57%
-pwwauth      41m 26s      ███░░░░░░░░░░░░░░░░░░░░░░  10.02%
-jesse        37m 9s       ███░░░░░░░░░░░░░░░░░░░░░░  8.98%
+PWWPLANNER   2h 39m 11s   ██████████░░░░░░░░░░░░░░░  37.56%
+PWWMOBIEL    1h 37m 57s   ██████░░░░░░░░░░░░░░░░░░░  23.11%
+PWWStatus    43m 42s      ███░░░░░░░░░░░░░░░░░░░░░░  10.31%
+pwwauth      41m 26s      ███░░░░░░░░░░░░░░░░░░░░░░  9.78%
+jesse        37m 9s       ███░░░░░░░░░░░░░░░░░░░░░░  8.76%
 ```
 
 # 📊 GitHub Stats:
