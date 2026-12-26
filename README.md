@@ -9,7 +9,7 @@ if you want to know what i use as a developer just look above this text
 <br>
 if you need a site just contact me on discord: jessiflessi1
 <br>
-If you want to have a site build by me [Click Here](https://jessehoekema.com/#contact-form)
+If you want to have a site built by me [Click Here](https://jessehoekema.com/#contact-form)
 
 # 💻 Tech Stack:
 ![techstack](https://raw.githubusercontent.com/JesseHoekema/JesseHoekema/refs/heads/main/skills.svg)
