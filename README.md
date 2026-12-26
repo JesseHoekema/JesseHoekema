@@ -9,27 +9,27 @@ if you want to know what i use as a developer just look above this text
 <br>
 if you need a site just contact me on discord: jessiflessi1
 <br>
-If you want to have a site built by me [Click Here](https://jessehoekema.com/#contact-form)
+If you want to have a site build by me [Click Here](https://jessehoekema.com/#contact-form)
 
 # 💻 Tech Stack:
 ![techstack](https://raw.githubusercontent.com/JesseHoekema/JesseHoekema/refs/heads/main/skills.svg)
 
 # 🕧 Coding Stats:
 
-> ⏱️ **Total this week:** 17 hrs 48 mins
+> ⏱️ **Total this week:** 17 hrs 49 mins
 
 ```text
 💾 Languages:
-unknown          12h 27m 19s   ███████████░░░░░░░░░░░░░░  41.87%
-Python           6h 55m 29s    ██████░░░░░░░░░░░░░░░░░░░  23.28%
+unknown          12h 28m 24s   ███████████░░░░░░░░░░░░░░  41.91%
+Python           6h 55m 29s    ██████░░░░░░░░░░░░░░░░░░░  23.27%
 HTML             3h 5m 41s     ███░░░░░░░░░░░░░░░░░░░░░░  10.40%
-Markdown         2h 49m 54s    ███░░░░░░░░░░░░░░░░░░░░░░  9.52%
+Markdown         2h 49m 54s    ███░░░░░░░░░░░░░░░░░░░░░░  9.51%
 Shell            1h 56m 55s    ██░░░░░░░░░░░░░░░░░░░░░░░  6.55%
 
 💼 Projects:
-robo-assistant   16h 20m 1s    ███████████████████████░░  88.34%
+robo-assistant   16h 21m 6s    ███████████████████████░░  88.35%
 PWWPLANNER       48m 31s       ██░░░░░░░░░░░░░░░░░░░░░░░  4.37%
-jesse            39m 22s       █░░░░░░░░░░░░░░░░░░░░░░░░  3.55%
+jesse            39m 22s       █░░░░░░░░░░░░░░░░░░░░░░░░  3.54%
 pwwauth          18m 23s       █░░░░░░░░░░░░░░░░░░░░░░░░  1.66%
 modules          16m 14s       █░░░░░░░░░░░░░░░░░░░░░░░░  1.46%
 ```
