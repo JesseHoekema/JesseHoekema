@@ -16,22 +16,22 @@ If you want to have a site build by me [Click Here](https://jessehoekema.com/#co
 
 # 🕧 Coding Stats:
 
-> ⏱️ **Total this week:** 16 hrs 58 mins
+> ⏱️ **Total this week:** 17 hrs 28 mins
 
 ```text
 💾 Languages:
-unknown                 12h 18m 19s   ████████████░░░░░░░░░░░░░  44.01%
-Python                  6h 1m 12s     ██████░░░░░░░░░░░░░░░░░░░  21.53%
-HTML                    3h 2m 46s     ███░░░░░░░░░░░░░░░░░░░░░░  10.89%
-Markdown                2h 23m 32s    ███░░░░░░░░░░░░░░░░░░░░░░  8.56%
-JavaScript              1h 30m 10s    ██░░░░░░░░░░░░░░░░░░░░░░░  5.37%
+unknown                 12h 48m 17s   ████████████░░░░░░░░░░░░░  44.51%
+Python                  6h 12m 50s    ██████░░░░░░░░░░░░░░░░░░░  21.60%
+HTML                    3h 7m 36s     ███░░░░░░░░░░░░░░░░░░░░░░  10.87%
+Markdown                2h 25m 32s    ███░░░░░░░░░░░░░░░░░░░░░░  8.43%
+JavaScript              1h 30m 10s    ██░░░░░░░░░░░░░░░░░░░░░░░  5.22%
 
 💼 Projects:
-robo-assistant          14h 51m 58s   ██████████████████████░░░  84.28%
-PWWPLANNER              48m 31s       ██░░░░░░░░░░░░░░░░░░░░░░░  4.58%
-Extension Tab manager   40m 14s       █░░░░░░░░░░░░░░░░░░░░░░░░  3.80%
-jesse                   33m 27s       █░░░░░░░░░░░░░░░░░░░░░░░░  3.16%
-pwwauth                 18m 23s       █░░░░░░░░░░░░░░░░░░░░░░░░  1.74%
+robo-assistant          15h 21m 1s    ██████████████████████░░░  84.25%
+PWWPLANNER              48m 31s       ██░░░░░░░░░░░░░░░░░░░░░░░  4.44%
+Extension Tab manager   46m 7s        ██░░░░░░░░░░░░░░░░░░░░░░░  4.22%
+jesse                   33m 27s       █░░░░░░░░░░░░░░░░░░░░░░░░  3.06%
+pwwauth                 18m 23s       █░░░░░░░░░░░░░░░░░░░░░░░░  1.68%
 ```
 
 # 📊 GitHub Stats:
