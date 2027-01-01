@@ -16,22 +16,22 @@ If you want to have a site build by me [Click Here](https://jessehoekema.com/#co
 
 # 🕧 Coding Stats:
 
-> ⏱️ **Total this week:** 18 hrs 29 mins
+> ⏱️ **Total this week:** 16 hrs 49 mins
 
 ```text
 💾 Languages:
-unknown                 14h 23m 29s   ████████████░░░░░░░░░░░░░  44.90%
-JavaScript              4h 26m 23s    ████░░░░░░░░░░░░░░░░░░░░░  13.85%
-Python                  3h 13m 22s    ███░░░░░░░░░░░░░░░░░░░░░░  10.06%
-Shell                   1h 58m 8s     ██░░░░░░░░░░░░░░░░░░░░░░░  6.14%
-Markdown                1h 43m 50s    ██░░░░░░░░░░░░░░░░░░░░░░░  5.40%
+unknown                 13h 2m 28s   ████████████░░░░░░░░░░░░░  45.06%
+JavaScript              4h 28m 39s   ████░░░░░░░░░░░░░░░░░░░░░  15.47%
+Shell                   2h 7m 7s     ██░░░░░░░░░░░░░░░░░░░░░░░  7.32%
+Python                  2h 6m 9s     ██░░░░░░░░░░░░░░░░░░░░░░░  7.27%
+Markdown                1h 33m 7s    ██░░░░░░░░░░░░░░░░░░░░░░░  5.36%
 
 💼 Projects:
-JHOS                    8h 59m 21s    ████████████░░░░░░░░░░░░░  44.15%
-robo-assistant          5h 30m 3s     ███████░░░░░░░░░░░░░░░░░░  27.02%
-jesse                   1h 8m 19s     ██░░░░░░░░░░░░░░░░░░░░░░░  5.59%
-seo-thing               54m 26s       ██░░░░░░░░░░░░░░░░░░░░░░░  4.46%
-Extension Tab manager   52m 38s       ██░░░░░░░░░░░░░░░░░░░░░░░  4.31%
+JHOS                    9h 29m 45s   █████████████░░░░░░░░░░░░  50.62%
+robo-assistant          3h 13m 12s   █████░░░░░░░░░░░░░░░░░░░░  17.16%
+jesse                   1h 10m 38s   ██░░░░░░░░░░░░░░░░░░░░░░░  6.28%
+seo-thing               1h 2m 38s    ██░░░░░░░░░░░░░░░░░░░░░░░  5.56%
+Extension Tab manager   52m 38s      ██░░░░░░░░░░░░░░░░░░░░░░░  4.68%
 ```
 
 # 📊 GitHub Stats:
